@@ -1,0 +1,81 @@
+{
+  "config": {
+    "manifest": "D:\\视觉大作业\\data\\terra_incognita\\manifest.csv",
+    "image_dir": "D:\\视觉大作业\\data\\terra_incognita\\eccv_18_all_images_sm",
+    "feature_cache": "data\\features\\terra_vitb14_336_l2.parquet",
+    "model_name": "vit_small_patch14_dinov2.lvd142m",
+    "model_weights": null,
+    "out_dir": "results\\terra_mvp_vitb14_min100",
+    "img_size": 336,
+    "batch_size": 24,
+    "C": 1.0,
+    "window": 256,
+    "step": 128,
+    "threshold_k": 7.0,
+    "seed": 0,
+    "source_location": "100",
+    "targets": [
+      "38",
+      "43",
+      "46"
+    ],
+    "min_source_count": 100,
+    "force_features": false,
+    "device": "cuda"
+  },
+  "source": {
+    "location": "100",
+    "n_train": 3730,
+    "n_val": 934,
+    "acc": 0.9464668094218416,
+    "macro_f1": 0.9338282339752527
+  },
+  "targets": [
+    {
+      "target": "38",
+      "n_target": 8308,
+      "target_acc": 0.6114588348579683,
+      "target_macro_f1": 0.44894137166692477,
+      "mean_pd_oracle": 0.8714886804421743,
+      "mean_pd_pseudo": 0.8874737222989401,
+      "spearman_oracle": 0.4285714285714286,
+      "spearman_pseudo": 0.08571428571428573,
+      "drift_delay": 0,
+      "drift_fpr": 0.0,
+      "drift_threshold": 0.0034448909318617648,
+      "n_source_windows": 28,
+      "n_target_windows": 63
+    },
+    {
+      "target": "43",
+      "n_target": 1936,
+      "target_acc": 0.5991735537190083,
+      "target_macro_f1": 0.3555136736718872,
+      "mean_pd_oracle": 1.09653240442276,
+      "mean_pd_pseudo": 1.1723849872748058,
+      "spearman_oracle": -0.028571428571428574,
+      "spearman_pseudo": 0.48571428571428577,
+      "drift_delay": 0,
+      "drift_fpr": 0.0,
+      "drift_threshold": 0.0034047128758950664,
+      "n_source_windows": 28,
+      "n_target_windows": 14
+    },
+    {
+      "target": "46",
+      "n_target": 3592,
+      "target_acc": 0.5776726057906458,
+      "target_macro_f1": 0.34758011279587303,
+      "mean_pd_oracle": 0.9190762341022491,
+      "mean_pd_pseudo": 0.9695006509621938,
+      "spearman_oracle": 0.3142857142857143,
+      "spearman_pseudo": 0.4285714285714286,
+      "drift_delay": 0,
+      "drift_fpr": 0.0,
+      "drift_threshold": 0.0035285474760507786,
+      "n_source_windows": 28,
+      "n_target_windows": 27
+    }
+  ],
+  "elapsed_sec": 7.243404388427734
+}

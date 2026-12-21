@@ -1,0 +1,20 @@
+module,metric,value,source
+Main,PACS photo->cartoon ViT-B/14 336 3-seed target acc,0.7526 ± 0.0004,results/pacs_mvp_multiseed/per_seed.csv
+Main,PACS target macro-F1 (3-seed),0.7504 ± 0.0011,results/pacs_mvp_multiseed/per_seed.csv
+Main,PACS non-person target acc / person acc,0.9087 / 0.005,results/P0_FINAL_SUMMARY.md
+M1,Drift detection PACS/Office-Home/Terra,"delay=0, FPR=0",results/RESULTS.md
+M1,"Drift stress protocol (abrupt/gradual/recovery, k=7)","detection=100%, recovery=100%, source FPR ~0",results/drift_protocol/FINDINGS.md
+M1,ADWIN delta=0.002 on short MMD series,detection=0% (negative baseline),results/drift_protocol/FINDINGS.md
+M2,PACS geometry PD_c pseudo Spearman (cartoon),0.976 ± 0.021,results/pacs_mvp_multiseed/per_seed.csv
+M2,Geometry study PACS clean/corruption PD_c oracle,0.913 / 0.980,results/geometry_study/FINDINGS.md
+M2,Geometry study Office-Home PD / Cosine oracle,0.227 / 0.379 (non-ceiling Cosine 0.541),results/geometry_study/FINDINGS.md
+M2,Failure detection AUROC (acc_drop>=0.1),PACS 0.95-0.99; Office-Home Cosine 0.67-0.74,results/geometry_study/summary_auroc.csv
+M3,ResNet-50 Grad-CAM A_center source->target,0.628 -> 0.526 (correct 0.598 vs incorrect 0.492),results/gradcam_mvp/gradcam_summary.json
+M3,ViT-B main-model Grad-CAM correct vs incorrect,0.415 vs 0.386 (2.9pp; no source->target drop),results/gradcam_vitb/gradcam_summary.json
+M4,Synthetic feature-noise MAE (ATC vs kNN),ATC 0.36-0.41; kNN 0.0603,results/estimation_mvp/mae_rmse.csv
+M4,Real corruption 20 conditions MAE (ATC-Entropy / pooled combo),0.0572 / 0.0472,results/corruption_benchmark/m4_mae_rmse.csv
+M4,LOCO unseen-family MAE (avg ATC-Entropy + kNN-aug),0.0390 (noise family 0.081 boundary),results/estimation_v3/loco_mae_rmse.csv
+M4,Office-Home external kNN MAE,0.0294,results/office_home/m4_mae_rmse.csv
+M5,PACS 7-class 5% budget Linear Probe target acc,0.93-0.95; source drop <=0.3pp,results/adaptation_v2/summary_by_budget.csv
+M5,Office-Home 65-class 25% budget entropy vs random,"0.902 vs 0.880 (base ~0.81, oracle ~0.91)",results/office_home_adapt/overall_by_budget.csv
+Terra,Terra label-shift TV / oracle prior gain,TV 0.47-0.58; oracle prior +3.3pp only; geometry unstable,results/terra_labelshift/summary.md

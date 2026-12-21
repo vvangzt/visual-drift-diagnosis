@@ -1,0 +1,111 @@
+{
+  "budgets": [
+    0.01,
+    0.05,
+    0.1,
+    0.25
+  ],
+  "methods": [
+    "random",
+    "entropy",
+    "coreset"
+  ],
+  "overall": [
+    {
+      "method": "coreset",
+      "budget": 0.01,
+      "target_acc_mean": 0.8203842395434834,
+      "target_acc_std": 0.0667620757499993,
+      "recovery_mean": 0.050119000876591234,
+      "source_drop_mean": -0.0006371049949031531
+    },
+    {
+      "method": "coreset",
+      "budget": 0.05,
+      "target_acc_mean": 0.8367509552945009,
+      "target_acc_std": 0.0640457510564652,
+      "recovery_mean": 0.22870317829744455,
+      "source_drop_mean": -0.0010193679918450622
+    },
+    {
+      "method": "coreset",
+      "budget": 0.1,
+      "target_acc_mean": 0.8532810069724039,
+      "target_acc_std": 0.05838353000898268,
+      "recovery_mean": 0.39569039505998993,
+      "source_drop_mean": -0.002420998980632009
+    },
+    {
+      "method": "coreset",
+      "budget": 0.25,
+      "target_acc_mean": 0.8890407873598336,
+      "target_acc_std": 0.046672228877861016,
+      "recovery_mean": 0.7739792350348862,
+      "source_drop_mean": -0.0016564729867482278
+    },
+    {
+      "method": "entropy",
+      "budget": 0.01,
+      "target_acc_mean": 0.8235819839608967,
+      "target_acc_std": 0.06604424178527475,
+      "recovery_mean": 0.08358787429876953,
+      "source_drop_mean": -0.0006371049949031655
+    },
+    {
+      "method": "entropy",
+      "budget": 0.05,
+      "target_acc_mean": 0.8501144094978736,
+      "target_acc_std": 0.06202609392029031,
+      "recovery_mean": 0.3834607459748816,
+      "source_drop_mean": -0.001274209989806331
+    },
+    {
+      "method": "entropy",
+      "budget": 0.1,
+      "target_acc_mean": 0.8701847171495065,
+      "target_acc_std": 0.0550431775625099,
+      "recovery_mean": 0.6056383682278781,
+      "source_drop_mean": -0.001274209989806331
+    },
+    {
+      "method": "entropy",
+      "budget": 0.25,
+      "target_acc_mean": 0.9019784101528161,
+      "target_acc_std": 0.04308851737604809,
+      "recovery_mean": 0.9233219313809822,
+      "source_drop_mean": -0.0019113149847094595
+    },
+    {
+      "method": "random",
+      "budget": 0.01,
+      "target_acc_mean": 0.8223706030884989,
+      "target_acc_std": 0.06584006206066527,
+      "recovery_mean": 0.06878701609137108,
+      "source_drop_mean": -0.0012742099898063186
+    },
+    {
+      "method": "random",
+      "budget": 0.05,
+      "target_acc_mean": 0.8380914072422743,
+      "target_acc_std": 0.05773123035223035,
+      "recovery_mean": 0.23133820412297645,
+      "source_drop_mean": -0.0019113149847094718
+    },
+    {
+      "method": "random",
+      "budget": 0.1,
+      "target_acc_mean": 0.855827325105241,
+      "target_acc_std": 0.051481107866689704,
+      "recovery_mean": 0.4196026082286153,
+      "source_drop_mean": -0.0021661569826707527
+    },
+    {
+      "method": "random",
+      "budget": 0.25,
+      "target_acc_mean": 0.8798272262154092,
+      "target_acc_std": 0.04543839574282674,
+      "recovery_mean": 0.6722260386594691,
+      "source_drop_mean": -0.002166156982670728
+    }
+  ]
+}

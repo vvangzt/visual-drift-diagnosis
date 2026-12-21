@@ -1,0 +1,50 @@
+{
+  "config": {
+    "source": "photo",
+    "target": "cartoon",
+    "model_name": "vit_small_patch14_dinov2.lvd142m",
+    "img_size": 224,
+    "batch_size": 32,
+    "window": 256,
+    "step": 128,
+    "adwin_delta": 0.002,
+    "seed": 0,
+    "max_umap_points": 3000,
+    "force_features": false,
+    "num_workers": 0,
+    "device": "cuda",
+    "out_dir": "D:\\视觉大作业\\results\\pacs_mvp"
+  },
+  "dataset": {
+    "n_total": 9991,
+    "n_source_train": 1336,
+    "n_source_val": 334,
+    "n_target": 2344
+  },
+  "linear_probe": {
+    "source_val_acc": 0.9970059880239521,
+    "source_val_macro_f1": 0.9968577111434254,
+    "target_acc": 0.7209897610921502,
+    "target_macro_f1": 0.6941152994461559,
+    "C": 1.0,
+    "class_weight": "balanced",
+    "feature_norm": "L2"
+  },
+  "drift": {
+    "gamma": 0.2712150062460932,
+    "window": 256,
+    "step": 128,
+    "adwin_delta": 0.002,
+    "n_source_windows": 9,
+    "n_target_windows": 17,
+    "alarms": [],
+    "detection_delay_windows": null,
+    "false_positive_rate": 0.0
+  },
+  "geometry": {
+    "spearman_pd_oracle_vs_acc_drop": 0.7142857142857144,
+    "spearman_pd_pseudo_vs_acc_drop": 0.7142857142857144,
+    "mean_pd_oracle": 1.0518794996397836,
+    "mean_pd_pseudo": 1.047855624130794
+  }
+}

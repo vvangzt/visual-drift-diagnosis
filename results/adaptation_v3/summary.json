@@ -1,0 +1,15 @@
+{
+  "budgets": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "methods": [
+    "random",
+    "slice_aware",
+    "slice_aware_v2",
+    "class_random",
+    "hdbscan_slice",
+    "hdbscan_slice_umap"
+  ]
+}

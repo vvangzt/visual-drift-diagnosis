@@ -1,0 +1,35 @@
+[
+  {
+    "target": "art_painting",
+    "n_classes": 7,
+    "target_acc": 0.7630208333333334,
+    "pd_oracle": 0.9523809523809526,
+    "pd_pseudo": 0.9523809523809526,
+    "cos_oracle": 0.34523809523809534,
+    "cos_pseudo": 0.07142857142857144,
+    "euc_oracle": 0.916666666666667,
+    "euc_pseudo": 0.880952380952381
+  },
+  {
+    "target": "cartoon",
+    "n_classes": 7,
+    "target_acc": 0.7525597269624574,
+    "pd_oracle": 1.0,
+    "pd_pseudo": 0.9761904761904763,
+    "cos_oracle": 0.4642857142857144,
+    "cos_pseudo": 0.1785714285714286,
+    "euc_oracle": 0.8928571428571429,
+    "euc_pseudo": 0.9404761904761907
+  },
+  {
+    "target": "sketch",
+    "n_classes": 6,
+    "target_acc": 0.7907016204292865,
+    "pd_oracle": 0.6571428571428571,
+    "pd_pseudo": 0.6571428571428571,
+    "cos_oracle": 0.23809523809523814,
+    "cos_pseudo": 0.02857142857142857,
+    "euc_oracle": 0.5238095238095238,
+    "euc_pseudo": 0.6571428571428571
+  }
+]

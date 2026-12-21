@@ -1,0 +1,110 @@
+{
+  "dataset": "Office-Home",
+  "source": "real_world",
+  "targets": [
+    "art",
+    "clipart",
+    "product"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "min_class_count": 10,
+  "methods": [
+    "atc_msp",
+    "atc_entropy",
+    "temp_atc",
+    "knn",
+    "hybrid"
+  ],
+  "target_summary": [
+    {
+      "target": "art",
+      "n_classes": 65,
+      "n_target": 2427,
+      "label_shift_tv": 0.17990930771835742,
+      "source_val_acc": 0.926605504587156,
+      "target_acc_mean": 0.8195302843016069,
+      "target_acc_std": 0.004058037825214734,
+      "target_macro_f1_mean": 0.7958510685695704,
+      "target_macro_f1_std": 0.004579187829320362,
+      "rho_oracle_mean": 0.29113156294380177,
+      "rho_pseudo_mean": 0.23043124969694287,
+      "rho_pseudo_std": 0.08004997202084033,
+      "mean_pd_oracle": 0.4728724877803754,
+      "mean_pd_pseudo": 0.44858597478805445,
+      "drift_delay_mean": 0.0,
+      "drift_fpr_mean": 0.0
+    },
+    {
+      "target": "clipart",
+      "n_classes": 65,
+      "n_target": 4365,
+      "label_shift_tv": 0.17516177177724304,
+      "source_val_acc": 0.926605504587156,
+      "target_acc_mean": 0.7245513554791905,
+      "target_acc_std": 0.0071876487908606665,
+      "target_macro_f1_mean": 0.7368742705157308,
+      "target_macro_f1_std": 0.005897856201860701,
+      "rho_oracle_mean": 0.15248593606724614,
+      "rho_pseudo_mean": -0.012682137123722792,
+      "rho_pseudo_std": 0.02932297128657405,
+      "mean_pd_oracle": 0.7174021557355538,
+      "mean_pd_pseudo": 0.6851453094910352,
+      "drift_delay_mean": 0.0,
+      "drift_fpr_mean": 0.0
+    },
+    {
+      "target": "product",
+      "n_classes": 65,
+      "n_target": 4439,
+      "label_shift_tv": 0.14350177084900081,
+      "source_val_acc": 0.926605504587156,
+      "target_acc_mean": 0.895246677179545,
+      "target_acc_std": 0.0010323441529524338,
+      "target_macro_f1_mean": 0.8969538053978675,
+      "target_macro_f1_std": 0.0007576400342769055,
+      "rho_oracle_mean": 0.23646315969309536,
+      "rho_pseudo_mean": 0.2216873174054049,
+      "rho_pseudo_std": 0.12235855378529417,
+      "mean_pd_oracle": 0.5113435350931608,
+      "mean_pd_pseudo": 0.49907424801435235,
+      "drift_delay_mean": 0.0,
+      "drift_fpr_mean": 0.0
+    }
+  ],
+  "m4_mae_rmse": [
+    {
+      "method": "knn",
+      "mae": 0.029389141575201116,
+      "rmse": 0.04949377267630667,
+      "bias": 0.02071402769134041
+    },
+    {
+      "method": "hybrid",
+      "mae": 0.03399039581806367,
+      "rmse": 0.06050417571194344,
+      "bias": 0.024791413470590502
+    },
+    {
+      "method": "atc_msp",
+      "mae": 0.11207248322365018,
+      "rmse": 0.17009480850473813,
+      "bias": -0.09033622952332751
+    },
+    {
+      "method": "temp_atc",
+      "mae": 0.12031711076077951,
+      "rmse": 0.18163915880396406,
+      "bias": -0.10531816729785272
+    },
+    {
+      "method": "atc_entropy",
+      "mae": 0.13967161145699608,
+      "rmse": 0.20344942889083506,
+      "bias": -0.1343874124783174
+    }
+  ]
+}

@@ -1,0 +1,651 @@
+{
+  "n_points": 795,
+  "datasets": {
+    "pacs_clean": {
+      "n_points": 63,
+      "n_conditions": 9,
+      "n_classes_mean": 7.0
+    },
+    "pacs_corruption": {
+      "n_points": 147,
+      "n_conditions": 21,
+      "n_classes_mean": 7.0
+    },
+    "office_home": {
+      "n_points": 585,
+      "n_conditions": 9,
+      "n_classes_mean": 65.0
+    }
+  },
+  "spearman_all_oracle": [
+    {
+      "dataset": "pacs_clean",
+      "metric": "pd",
+      "spearman_mean": 0.9126984126984128,
+      "spearman_std": 0.096877425521696,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "pacs_clean",
+      "metric": "cos",
+      "spearman_mean": 0.44444444444444453,
+      "spearman_std": 0.08266931212698278,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "pacs_clean",
+      "metric": "euc",
+      "spearman_mean": 0.8373015873015874,
+      "spearman_std": 0.10117102209509493,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "pacs_clean",
+      "metric": "fisher",
+      "spearman_mean": 0.896825396825397,
+      "spearman_std": 0.08492434348822499,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "pacs_clean",
+      "metric": "mmd",
+      "spearman_mean": 0.8928571428571429,
+      "spearman_std": 0.05050762722761052,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "pacs_corruption",
+      "metric": "pd",
+      "spearman_mean": 0.9795918367346941,
+      "spearman_std": 0.032268139389473184,
+      "n_conditions": 21
+    },
+    {
+      "dataset": "pacs_corruption",
+      "metric": "cos",
+      "spearman_mean": 0.38265306122448994,
+      "spearman_std": 0.11408510089284646,
+      "n_conditions": 21
+    },
+    {
+      "dataset": "pacs_corruption",
+      "metric": "euc",
+      "spearman_mean": 0.8911564625850341,
+      "spearman_std": 0.03013613120181865,
+      "n_conditions": 21
+    },
+    {
+      "dataset": "pacs_corruption",
+      "metric": "fisher",
+      "spearman_mean": 0.9421768707482998,
+      "spearman_std": 0.03208837119747145,
+      "n_conditions": 21
+    },
+    {
+      "dataset": "pacs_corruption",
+      "metric": "mmd",
+      "spearman_mean": 0.8911564625850342,
+      "spearman_std": 0.04607556865355128,
+      "n_conditions": 21
+    },
+    {
+      "dataset": "office_home",
+      "metric": "pd",
+      "spearman_mean": 0.22669355290138105,
+      "spearman_std": 0.08775058271554745,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "office_home",
+      "metric": "cos",
+      "spearman_mean": 0.37925134408855393,
+      "spearman_std": 0.09701926486435042,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "office_home",
+      "metric": "euc",
+      "spearman_mean": 0.31410734680698227,
+      "spearman_std": 0.09369609726668762,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "office_home",
+      "metric": "fisher",
+      "spearman_mean": 0.17350745315321364,
+      "spearman_std": 0.10280701907533832,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "office_home",
+      "metric": "mmd",
+      "spearman_mean": 0.2800807765438838,
+      "spearman_std": 0.0870650322689131,
+      "n_conditions": 9
+    }
+  ],
+  "spearman_all_pseudo": [
+    {
+      "dataset": "pacs_clean",
+      "metric": "pd",
+      "spearman_mean": 0.861904761904762,
+      "spearman_std": 0.15304913028560196,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "pacs_clean",
+      "metric": "cos",
+      "spearman_mean": 0.09285714285714287,
+      "spearman_std": 0.07722511781060408,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "pacs_clean",
+      "metric": "euc",
+      "spearman_mean": 0.8261904761904764,
+      "spearman_std": 0.13821833594,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "pacs_clean",
+      "metric": "fisher",
+      "spearman_mean": 0.857936507936508,
+      "spearman_std": 0.14984665042801212,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "pacs_clean",
+      "metric": "mmd",
+      "spearman_mean": 0.8873015873015874,
+      "spearman_std": 0.11447295068001777,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "pacs_corruption",
+      "metric": "pd",
+      "spearman_mean": 0.9554421768707484,
+      "spearman_std": 0.04839025644565641,
+      "n_conditions": 21
+    },
+    {
+      "dataset": "pacs_corruption",
+      "metric": "cos",
+      "spearman_mean": 0.08537414965986397,
+      "spearman_std": 0.25923634010583546,
+      "n_conditions": 21
+    },
+    {
+      "dataset": "pacs_corruption",
+      "metric": "euc",
+      "spearman_mean": 0.9068027210884357,
+      "spearman_std": 0.04631599068969052,
+      "n_conditions": 21
+    },
+    {
+      "dataset": "pacs_corruption",
+      "metric": "fisher",
+      "spearman_mean": 0.9340136054421772,
+      "spearman_std": 0.047477924997045576,
+      "n_conditions": 21
+    },
+    {
+      "dataset": "pacs_corruption",
+      "metric": "mmd",
+      "spearman_mean": 0.9363945578231296,
+      "spearman_std": 0.041056549325187534,
+      "n_conditions": 21
+    },
+    {
+      "dataset": "office_home",
+      "metric": "pd",
+      "spearman_mean": 0.146478809992875,
+      "spearman_std": 0.13274391265377317,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "office_home",
+      "metric": "cos",
+      "spearman_mean": 0.2672258922106353,
+      "spearman_std": 0.04568222387473329,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "office_home",
+      "metric": "euc",
+      "spearman_mean": 0.2316189899126248,
+      "spearman_std": 0.09446550618423206,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "office_home",
+      "metric": "fisher",
+      "spearman_mean": 0.12008516899960113,
+      "spearman_std": 0.13595371135465847,
+      "n_conditions": 9
+    },
+    {
+      "dataset": "office_home",
+      "metric": "mmd",
+      "spearman_mean": 0.22593317294566204,
+      "spearman_std": 0.10341713610389154,
+      "n_conditions": 9
+    }
+  ],
+  "auroc_drop_ge_0.1_oracle": [
+    {
+      "dataset": "pacs_clean",
+      "mode": "oracle",
+      "metric": "pd",
+      "threshold": 0.1,
+      "n_conditions": 9,
+      "mean_positive_classes": 2.4444444444444446,
+      "auroc_mean": 0.9722222222222222,
+      "auroc_std": 0.039283710065919325
+    },
+    {
+      "dataset": "pacs_clean",
+      "mode": "oracle",
+      "metric": "cos",
+      "threshold": 0.1,
+      "n_conditions": 9,
+      "mean_positive_classes": 2.4444444444444446,
+      "auroc_mean": 0.8148148148148149,
+      "auroc_std": 0.09764019501084495
+    },
+    {
+      "dataset": "pacs_clean",
+      "mode": "oracle",
+      "metric": "euc",
+      "threshold": 0.1,
+      "n_conditions": 9,
+      "mean_positive_classes": 2.4444444444444446,
+      "auroc_mean": 0.9666666666666666,
+      "auroc_std": 0.04714045207910316
+    },
+    {
+      "dataset": "pacs_clean",
+      "mode": "oracle",
+      "metric": "fisher",
+      "threshold": 0.1,
+      "n_conditions": 9,
+      "mean_positive_classes": 2.4444444444444446,
+      "auroc_mean": 0.9499999999999998,
+      "auroc_std": 0.04513354669242201
+    },
+    {
+      "dataset": "pacs_clean",
+      "mode": "oracle",
+      "metric": "mmd",
+      "threshold": 0.1,
+      "n_conditions": 9,
+      "mean_positive_classes": 2.4444444444444446,
+      "auroc_mean": 0.9777777777777779,
+      "auroc_std": 0.0415739709641549
+    },
+    {
+      "dataset": "pacs_corruption",
+      "mode": "oracle",
+      "metric": "pd",
+      "threshold": 0.1,
+      "n_conditions": 21,
+      "mean_positive_classes": 2.9047619047619047,
+      "auroc_mean": 0.9904761904761903,
+      "auroc_std": 0.029354352395090353
+    },
+    {
+      "dataset": "pacs_corruption",
+      "mode": "oracle",
+      "metric": "cos",
+      "threshold": 0.1,
+      "n_conditions": 21,
+      "mean_positive_classes": 2.9047619047619047,
+      "auroc_mean": 0.6404761904761906,
+      "auroc_std": 0.2528970464433566
+    },
+    {
+      "dataset": "pacs_corruption",
+      "mode": "oracle",
+      "metric": "euc",
+      "threshold": 0.1,
+      "n_conditions": 21,
+      "mean_positive_classes": 2.9047619047619047,
+      "auroc_mean": 0.9634920634920634,
+      "auroc_std": 0.09861729883815282
+    },
+    {
+      "dataset": "pacs_corruption",
+      "mode": "oracle",
+      "metric": "fisher",
+      "threshold": 0.1,
+      "n_conditions": 21,
+      "mean_positive_classes": 2.9047619047619047,
+      "auroc_mean": 0.9380952380952379,
+      "auroc_std": 0.04856209060564556
+    },
+    {
+      "dataset": "pacs_corruption",
+      "mode": "oracle",
+      "metric": "mmd",
+      "threshold": 0.1,
+      "n_conditions": 21,
+      "mean_positive_classes": 2.9047619047619047,
+      "auroc_mean": 0.9476190476190474,
+      "auroc_std": 0.08201911544611946
+    },
+    {
+      "dataset": "office_home",
+      "mode": "oracle",
+      "metric": "pd",
+      "threshold": 0.1,
+      "n_conditions": 9,
+      "mean_positive_classes": 27.0,
+      "auroc_mean": 0.6179270933272529,
+      "auroc_std": 0.07390433187154964
+    },
+    {
+      "dataset": "office_home",
+      "mode": "oracle",
+      "metric": "cos",
+      "threshold": 0.1,
+      "n_conditions": 9,
+      "mean_positive_classes": 27.0,
+      "auroc_mean": 0.7348768882866659,
+      "auroc_std": 0.0495831985505779
+    },
+    {
+      "dataset": "office_home",
+      "mode": "oracle",
+      "metric": "euc",
+      "threshold": 0.1,
+      "n_conditions": 9,
+      "mean_positive_classes": 27.0,
+      "auroc_mean": 0.683070737208826,
+      "auroc_std": 0.049611745106319396
+    },
+    {
+      "dataset": "office_home",
+      "mode": "oracle",
+      "metric": "fisher",
+      "threshold": 0.1,
+      "n_conditions": 9,
+      "mean_positive_classes": 27.0,
+      "auroc_mean": 0.582939230368805,
+      "auroc_std": 0.06903719310240322
+    },
+    {
+      "dataset": "office_home",
+      "mode": "oracle",
+      "metric": "mmd",
+      "threshold": 0.1,
+      "n_conditions": 9,
+      "mean_positive_classes": 27.0,
+      "auroc_mean": 0.660854197251972,
+      "auroc_std": 0.05679722046077692
+    }
+  ],
+  "rank_fusion": [
+    {
+      "dataset": "pacs_clean",
+      "mode": "oracle",
+      "fusion": "pd_cos",
+      "n_conditions": 9,
+      "spearman_mean": 0.7883449191712097,
+      "spearman_std": 0.05236247432950161
+    },
+    {
+      "dataset": "pacs_clean",
+      "mode": "oracle",
+      "fusion": "pd_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.936084513323729,
+      "spearman_std": 0.044618598178002664
+    },
+    {
+      "dataset": "pacs_clean",
+      "mode": "oracle",
+      "fusion": "cos_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.7008937100052473,
+      "spearman_std": 0.051396366240982226
+    },
+    {
+      "dataset": "pacs_clean",
+      "mode": "oracle",
+      "fusion": "pd_cos_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.8788599540212053,
+      "spearman_std": 0.056956936110032275
+    },
+    {
+      "dataset": "pacs_clean",
+      "mode": "oracle",
+      "fusion": "pd_cos_fisher_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.931372606115413,
+      "spearman_std": 0.04241262416650327
+    },
+    {
+      "dataset": "pacs_clean",
+      "mode": "pseudo",
+      "fusion": "pd_cos",
+      "n_conditions": 9,
+      "spearman_mean": 0.6439781360350745,
+      "spearman_std": 0.10265019172355316
+    },
+    {
+      "dataset": "pacs_clean",
+      "mode": "pseudo",
+      "fusion": "pd_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.9232568316600648,
+      "spearman_std": 0.08077052967371232
+    },
+    {
+      "dataset": "pacs_clean",
+      "mode": "pseudo",
+      "fusion": "cos_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.5980424795370676,
+      "spearman_std": 0.10234052567208653
+    },
+    {
+      "dataset": "pacs_clean",
+      "mode": "pseudo",
+      "fusion": "pd_cos_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.8027987254669539,
+      "spearman_std": 0.13355301567748457
+    },
+    {
+      "dataset": "pacs_clean",
+      "mode": "pseudo",
+      "fusion": "pd_cos_fisher_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.8887785244122194,
+      "spearman_std": 0.10889093728634151
+    },
+    {
+      "dataset": "pacs_corruption",
+      "mode": "oracle",
+      "fusion": "pd_cos",
+      "n_conditions": 21,
+      "spearman_mean": 0.7926311351762434,
+      "spearman_std": 0.05850233246383332
+    },
+    {
+      "dataset": "pacs_corruption",
+      "mode": "oracle",
+      "fusion": "pd_mmd",
+      "n_conditions": 21,
+      "spearman_mean": 0.9515624561251183,
+      "spearman_std": 0.029711540483334006
+    },
+    {
+      "dataset": "pacs_corruption",
+      "mode": "oracle",
+      "fusion": "cos_mmd",
+      "n_conditions": 21,
+      "spearman_mean": 0.6707222523365916,
+      "spearman_std": 0.06671375801873912
+    },
+    {
+      "dataset": "pacs_corruption",
+      "mode": "oracle",
+      "fusion": "pd_cos_mmd",
+      "n_conditions": 21,
+      "spearman_mean": 0.8859640098677766,
+      "spearman_std": 0.044871508293417225
+    },
+    {
+      "dataset": "pacs_corruption",
+      "mode": "oracle",
+      "fusion": "pd_cos_fisher_mmd",
+      "n_conditions": 21,
+      "spearman_mean": 0.933805782595036,
+      "spearman_std": 0.04523710298117745
+    },
+    {
+      "dataset": "pacs_corruption",
+      "mode": "pseudo",
+      "fusion": "pd_cos",
+      "n_conditions": 21,
+      "spearman_mean": 0.6101353680634757,
+      "spearman_std": 0.10342106555821676
+    },
+    {
+      "dataset": "pacs_corruption",
+      "mode": "pseudo",
+      "fusion": "pd_mmd",
+      "n_conditions": 21,
+      "spearman_mean": 0.953878780058894,
+      "spearman_std": 0.034817359752392744
+    },
+    {
+      "dataset": "pacs_corruption",
+      "mode": "pseudo",
+      "fusion": "cos_mmd",
+      "n_conditions": 21,
+      "spearman_mean": 0.5559499306292923,
+      "spearman_std": 0.12419949352690372
+    },
+    {
+      "dataset": "pacs_corruption",
+      "mode": "pseudo",
+      "fusion": "pd_cos_mmd",
+      "n_conditions": 21,
+      "spearman_mean": 0.8802886620972123,
+      "spearman_std": 0.0644980010379796
+    },
+    {
+      "dataset": "pacs_corruption",
+      "mode": "pseudo",
+      "fusion": "pd_cos_fisher_mmd",
+      "n_conditions": 21,
+      "spearman_mean": 0.9261662103549921,
+      "spearman_std": 0.03673030997601944
+    },
+    {
+      "dataset": "office_home",
+      "mode": "oracle",
+      "fusion": "pd_cos",
+      "n_conditions": 9,
+      "spearman_mean": 0.3614516999012396,
+      "spearman_std": 0.084488655421786
+    },
+    {
+      "dataset": "office_home",
+      "mode": "oracle",
+      "fusion": "pd_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.2649209409056402,
+      "spearman_std": 0.0805370595001481
+    },
+    {
+      "dataset": "office_home",
+      "mode": "oracle",
+      "fusion": "cos_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.347285299994414,
+      "spearman_std": 0.08679282059383972
+    },
+    {
+      "dataset": "office_home",
+      "mode": "oracle",
+      "fusion": "pd_cos_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.332080316194316,
+      "spearman_std": 0.08077843985169206
+    },
+    {
+      "dataset": "office_home",
+      "mode": "oracle",
+      "fusion": "pd_cos_fisher_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.2964696265774376,
+      "spearman_std": 0.07757669735796026
+    },
+    {
+      "dataset": "office_home",
+      "mode": "pseudo",
+      "fusion": "pd_cos",
+      "n_conditions": 9,
+      "spearman_mean": 0.248566742415047,
+      "spearman_std": 0.08644782647924366
+    },
+    {
+      "dataset": "office_home",
+      "mode": "pseudo",
+      "fusion": "pd_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.19846007740903135,
+      "spearman_std": 0.11006755892175313
+    },
+    {
+      "dataset": "office_home",
+      "mode": "pseudo",
+      "fusion": "cos_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.26379275684535874,
+      "spearman_std": 0.07734217225215446
+    },
+    {
+      "dataset": "office_home",
+      "mode": "pseudo",
+      "fusion": "pd_cos_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.2430484801100163,
+      "spearman_std": 0.09136475212021138
+    },
+    {
+      "dataset": "office_home",
+      "mode": "pseudo",
+      "fusion": "pd_cos_fisher_mmd",
+      "n_conditions": 9,
+      "spearman_mean": 0.21680097841849427,
+      "spearman_std": 0.1035659452688674
+    }
+  ],
+  "metric_relations": [
+    {
+      "dataset": "pacs_clean",
+      "rho_pd_cos": 0.45190092165898627,
+      "rho_log_pd_cos_vs_log_source_intra": -0.6642644292980335,
+      "rho_source_intra_vs_acc_drop": -0.5330274474351754,
+      "n_points": 63
+    },
+    {
+      "dataset": "pacs_corruption",
+      "rho_pd_cos": 0.42510332529902,
+      "rho_log_pd_cos_vs_log_source_intra": -0.6824481375194587,
+      "rho_source_intra_vs_acc_drop": -0.5835244500215695,
+      "n_points": 147
+    },
+    {
+      "dataset": "office_home",
+      "rho_pd_cos": 0.6610688935482054,
+      "rho_log_pd_cos_vs_log_source_intra": -0.7743981155251769,
+      "rho_source_intra_vs_acc_drop": 0.06937572114637162,
+      "n_points": 585
+    }
+  ]
+}

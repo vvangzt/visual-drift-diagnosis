@@ -1,0 +1,5 @@
+target,class,category,source_prior,est_target_prior
+38,5,empty,0.25,0.049506776034832
+38,6,opossum,0.25,0.3971782922744751
+38,7,rabbit,0.25,0.13175338506698608
+38,8,raccoon,0.25,0.4215605556964874

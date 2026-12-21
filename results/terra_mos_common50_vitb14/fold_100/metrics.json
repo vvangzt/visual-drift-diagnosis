@@ -1,0 +1,62 @@
+{
+  "config": {
+    "manifest": "D:\\视觉大作业\\data\\terra_incognita\\manifest.csv",
+    "image_dir": "D:\\视觉大作业\\data\\terra_incognita\\eccv_18_all_images_sm",
+    "feature_cache": "data\\features\\terra_vitb14_336_l2.parquet",
+    "model_name": "vit_small_patch14_dinov2.lvd142m",
+    "model_weights": null,
+    "out_dir": "results\\terra_mos_common50_vitb14\\fold_100",
+    "img_size": 336,
+    "batch_size": 24,
+    "C": 1.0,
+    "window": 256,
+    "step": 128,
+    "threshold_k": 7.0,
+    "seed": 0,
+    "source_location": "100",
+    "source_locations": [
+      "38",
+      "43",
+      "46"
+    ],
+    "targets": [
+      "100"
+    ],
+    "min_source_count": 0,
+    "common_min_count": 50,
+    "prior_correction": "none",
+    "prior_source": "uniform",
+    "prior_iters": 100,
+    "force_features": false,
+    "device": "cuda"
+  },
+  "source": {
+    "locations": [
+      "38",
+      "43",
+      "46"
+    ],
+    "n_train": 9746,
+    "n_val": 2437,
+    "acc": 0.9052113254000821,
+    "macro_f1": 0.8799237236991666
+  },
+  "targets": [
+    {
+      "target": "100",
+      "n_target": 3814,
+      "target_acc": 0.6877294179339276,
+      "target_macro_f1": 0.5212409331897975,
+      "mean_pd_oracle": 0.7344416081905365,
+      "mean_pd_pseudo": 0.7148208022117615,
+      "spearman_oracle": 0.39999999999999997,
+      "spearman_pseudo": 0.7999999999999999,
+      "drift_delay": 0,
+      "drift_fpr": 0.0,
+      "drift_threshold": 0.004370049133938174,
+      "n_source_windows": 75,
+      "n_target_windows": 28
+    }
+  ],
+  "elapsed_sec": 10.715094089508057
+}

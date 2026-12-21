@@ -1,0 +1,78 @@
+{
+  "config": {
+    "manifest": "D:\\视觉大作业\\data\\terra_incognita\\manifest.csv",
+    "image_dir": "D:\\视觉大作业\\data\\terra_incognita\\eccv_18_all_images_sm",
+    "feature_cache": "D:\\视觉大作业\\data\\features\\terra_vits14_336_l2.parquet",
+    "out_dir": "D:\\视觉大作业\\results\\terra_mvp",
+    "img_size": 336,
+    "batch_size": 24,
+    "C": 10.0,
+    "window": 256,
+    "step": 128,
+    "threshold_k": 7.0,
+    "seed": 0,
+    "source_location": "100",
+    "targets": [
+      "38",
+      "43",
+      "46"
+    ],
+    "force_features": false,
+    "device": "cuda"
+  },
+  "source": {
+    "location": "100",
+    "n_train": 3903,
+    "n_val": 976,
+    "acc": 0.9149590163934426,
+    "macro_f1": 0.8744717734844263
+  },
+  "targets": [
+    {
+      "target": "38",
+      "n_target": 9767,
+      "target_acc": 0.2690693150404423,
+      "target_macro_f1": 0.1894987972080616,
+      "mean_pd_oracle": 0.9881785333156585,
+      "mean_pd_pseudo": 0.9435686945915223,
+      "spearman_oracle": -0.43769199144964654,
+      "spearman_pseudo": -0.21276694028802262,
+      "drift_delay": 0,
+      "drift_fpr": 0.0,
+      "drift_threshold": 0.0033684893848945794,
+      "n_source_windows": 29,
+      "n_target_windows": 75
+    },
+    {
+      "target": "43",
+      "n_target": 4019,
+      "target_acc": 0.2677282906195571,
+      "target_macro_f1": 0.17103636922925855,
+      "mean_pd_oracle": 1.17152099609375,
+      "mean_pd_pseudo": 1.1325030744075775,
+      "spearman_oracle": 0.23636363636363633,
+      "spearman_pseudo": 0.06666666666666665,
+      "drift_delay": 0,
+      "drift_fpr": 0.0,
+      "drift_threshold": 0.003188298943623099,
+      "n_source_windows": 29,
+      "n_target_windows": 30
+    },
+    {
+      "target": "46",
+      "n_target": 6119,
+      "target_acc": 0.35577708775943784,
+      "target_macro_f1": 0.22123360175758675,
+      "mean_pd_oracle": 1.0137314677238465,
+      "mean_pd_pseudo": 1.016975885629654,
+      "spearman_oracle": 0.5151515151515151,
+      "spearman_pseudo": 0.41818181818181815,
+      "drift_delay": 0,
+      "drift_fpr": 0.0,
+      "drift_threshold": 0.0032503868427558066,
+      "n_source_windows": 29,
+      "n_target_windows": 46
+    }
+  ],
+  "elapsed_sec": 7.648082256317139
+}

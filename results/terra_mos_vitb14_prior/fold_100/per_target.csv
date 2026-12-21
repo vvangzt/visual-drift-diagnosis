@@ -1,0 +1,2 @@
+target,n_target,target_acc,target_macro_f1,mean_pd_oracle,mean_pd_pseudo,spearman_oracle,spearman_pseudo,drift_delay,drift_fpr,drift_threshold,n_source_windows,n_target_windows
+100,4879,0.5515474482475917,0.3907018405404063,0.7597319781780243,0.7784763455390931,0.4424242424242424,0.6969696969696969,0,0.0,0.005539353164007647,123,37

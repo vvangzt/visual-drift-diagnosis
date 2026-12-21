@@ -1,0 +1,44 @@
+{
+  "source": "L100",
+  "source_train_distribution": {
+    "0_bird": 0.011,
+    "1_bobcat": 0.012,
+    "2_cat": 0.046,
+    "3_coyote": 0.003,
+    "4_dog": 0.079,
+    "5_empty": 0.037,
+    "6_opossum": 0.203,
+    "7_rabbit": 0.019,
+    "8_raccoon": 0.523,
+    "9_squirrel": 0.068
+  },
+  "targets": {
+    "38": {
+      "n": 9767,
+      "tv_distance": 0.583,
+      "target_distribution": {
+        "0_bird": 0.000, "1_bobcat": 0.001, "2_cat": 0.235, "3_coyote": 0.005,
+        "4_dog": 0.037, "5_empty": 0.020, "6_opossum": 0.461, "7_rabbit": 0.143,
+        "8_raccoon": 0.020, "9_squirrel": 0.078
+      }
+    },
+    "43": {
+      "n": 4019,
+      "tv_distance": 0.577,
+      "target_distribution": {
+        "0_bird": 0.018, "1_bobcat": 0.275, "2_cat": 0.001, "3_coyote": 0.208,
+        "4_dog": 0.049, "5_empty": 0.140, "6_opossum": 0.193, "7_rabbit": 0.018,
+        "8_raccoon": 0.097, "9_squirrel": 0.002
+      }
+    },
+    "46": {
+      "n": 6119,
+      "tv_distance": 0.466,
+      "target_distribution": {
+        "0_bird": 0.015, "1_bobcat": 0.163, "2_cat": 0.003, "3_coyote": 0.143,
+        "4_dog": 0.005, "5_empty": 0.119, "6_opossum": 0.219, "7_rabbit": 0.092,
+        "8_raccoon": 0.239, "9_squirrel": 0.002
+      }
+    }
+  }
+}
